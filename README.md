@@ -1,7 +1,5 @@
-<div> <p align="center">
-    <h1 align="center">Urban Heat Island Mapping-2024</h1>
-  <h2 align="center">Rajshahi District, Bangladesh</h2>
-</p></div>
+<h1 align="center">Urban Heat Island Mapping-2024</h1>
+<h2 align="center">Rajshahi District, Bangladesh</h2>
 
 <p align="center">
   <img src="UHI_Rajshahi_2024.png"
