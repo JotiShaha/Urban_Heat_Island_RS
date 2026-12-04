@@ -1,9 +1,7 @@
-<p align="center">
-  <strong>
+<div> <p align="center">
     <h1 align="center">Urban Heat Island Mapping-2024</h1>
-  </strong>
   <h2 align="center">Rajshahi District, Bangladesh</h2>
-</p>
+</p></div>
 
 <p align="center">
   <img src="UHI_Rajshahi_2024.png"
@@ -42,7 +40,7 @@ thermal conditions.
   <li>Map visualization and cartographic design using ArcGIS Pro</li>
 </ul>
 
-<p><strong>Results</strong></p>
+<p><strong><h3>Results</h3></strong></p>
 
 <p align="justify">
 The map illustrates the spatial variability of the mapped UHI indicator
@@ -51,7 +49,7 @@ ranging from -1.92 to 3.89, highlighting spatial differences in thermal
 conditions.
 </p>
 
-<p><strong>Tools & Technologies</strong></p>
+<p><strong><h3>Tools & Technologies</h3></strong></p>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white">
@@ -61,7 +59,4 @@ conditions.
   <img src="https://img.shields.io/badge/GIS-7952B3?style=for-the-badge">
 </p>
 
-<p align="center">
-  <strong>Map Author: Joti Shaha</strong><br>
-  GIS & Remote Sensing Analyst
-</p>
+
